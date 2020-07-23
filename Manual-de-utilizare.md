@@ -1,6 +1,3 @@
-# Manual de utilizare
-Această pagină conține informații despre felul în care funcționează aplicația de vizualizare.
-
 # 1. Selectarea unui algoritm:
 ![Graphviser app - algorithm selection](https://user-images.githubusercontent.com/54114237/88305083-c1560680-cd11-11ea-9c4c-58e68a9a9e09.gif)
 
