@@ -4,7 +4,7 @@
 # 2. Desenarea unui graf:
 ![Graphviser app - BinaryTree algorithm](https://user-images.githubusercontent.com/54114237/88309503-0b8db680-cd17-11ea-8dd7-f1e8a56e4406.gif)
 
-# 3. Redarea unei animații și controlarea acesteia:
+# 3. Rularea unei animații și controlarea acestuia:
 ![Graphviser app - algorithm](https://user-images.githubusercontent.com/54114237/88309755-6f17e400-cd17-11ea-8a57-f2e2f854507e.gif)
 
 # 4. Schimbarea unui algoritm:
